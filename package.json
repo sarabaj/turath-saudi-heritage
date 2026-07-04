@@ -1,0 +1,25 @@
+{
+  "name": "turath-saudi-heritage",
+  "version": "1.0.0",
+  "main": "assets/js/server.js",
+  "scripts": {
+    "start": "node assets/js/server.js"
+  },
+  "keywords": [
+    "saudi-arabia",
+    "heritage",
+    "tourism",
+    "web-project",
+    "nodejs",
+    "mysql"
+  ],
+  "author": "Sara Bajrsh",
+  "license": "MIT",
+  "description": "A web project that showcases Saudi heritage, landmarks, regions, and cultural destinations.",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
